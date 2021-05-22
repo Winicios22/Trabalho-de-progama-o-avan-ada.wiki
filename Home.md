@@ -4,4 +4,4 @@
  
 ##### Olá tudo bem, saiba mais um pouco sobre nosso projeto. 
 
-Esse projeto tem como função principal ser uma aplicação em Java que permita que o usuário possa criar seu play list a partir de um catalogo de músicas que ele cadastrara previamente. 
+Esse projeto tem como função principal ser uma aplicação em Java que permita que o usuário possa criar sua play list a partir de um catalogo de músicas que ele cadastrara previamente. 
