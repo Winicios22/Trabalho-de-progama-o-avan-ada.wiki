@@ -9,3 +9,5 @@ Esse projeto tem como função principal ser uma aplicação desktop em Java que
 usaremos alguns padrões de projetos nessa aplicação esses padrões são iterator ,singleton .
 
 [Apresentação do projeto](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Projeto-PlayList)
+
+[padrão iterator](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-Iterator)
