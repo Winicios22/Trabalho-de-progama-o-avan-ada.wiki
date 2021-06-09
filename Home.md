@@ -11,3 +11,5 @@ usaremos alguns padrões de projetos nessa aplicação esses padrões são itera
 [Apresentação do projeto](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Projeto-PlayList)
 
 [padrão iterator](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-Iterator)
+
+[Padrão singleton](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-singleton)
