@@ -13,3 +13,5 @@ usaremos alguns padrões de projetos nessa aplicação esses padrões são itera
 [padrão iterator](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-Iterator)
 
 [Padrão singleton](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-singleton)
+
+[Padrão decorator](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-decorator)
