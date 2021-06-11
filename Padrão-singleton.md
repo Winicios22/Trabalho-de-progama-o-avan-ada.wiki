@@ -25,7 +25,28 @@ Através dessa instancia e desse método a classe garante que aja um ponto de ac
     }
 
 Que e usado para adicionar musicas no dispositivo que onde fica todas as musicas que podem ser selecionadas para compor uma play list.
+
+    public void criarPL(String nome){
+       if(vr(nome)!= true){
+       playlists.add(new PlayList(nome));
+        System.out.println("Nova PlayList " + nome + " foi criada!");
+       }else{System.out.println("Já existe uma playlist com o nome "+ nome);}
+    }
    
+    public void excluirPL(int index){
+       int i=0;
+       while(playlists.hasNext()){
+            PlayList pla = (PlayList) playlists.next();
+            if(i == index){
+                playlists.remove(pla);
+       System.out.println("A playlist "+ pla.getNome() + " foi excluida com sucesso!");
+            }
+            i++;
+        }
+    }
+
+Que são respopnsaveis por criar e excluir play lists. 
+
 
 ## Código:
 
