@@ -4,9 +4,9 @@ O projeto de PlayList utiliza o padrão de projeto Iterator para percorrer as li
 
 O padrão de projeto iterator utilizado no código contém uma classe Interface e usa dois métodos padrão:  
 
-package ProjectPL.IteratorUtil;
+    package ProjectPL.IteratorUtil;
 
-public interface myIterator {
+    public interface myIterator {
     
      // tem proximo
     boolean hasNext();
