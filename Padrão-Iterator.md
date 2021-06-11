@@ -16,7 +16,7 @@ O padrão de projeto iterator utilizado no código contém uma classe Interface 
 
 Outras duas classes chamadas IteratorMusica e IteratorPL implementam a classe myIterator onde é adicionado algoritmos específicos para percorrer a coleção. O objeto iterador deve monitorar o progresso da travessia por conta própria.
 
-O iteratorMusica contém um atributo de lista do tipo ArrayListM<Musica> responsável por armazenar o as musicas.
+O iteratorMusica contém um atributo de lista do tipo ArrayList<Musica> responsável por armazenar o as musicas.
 
       package  ProjectPL.IteratorUtil ; 
 
@@ -64,5 +64,9 @@ O iteratorMusica contém um atributo de lista do tipo ArrayListM<Musica> respons
          } 
     
           } 
+
+
+O iteratorPL contém um atributo de lista do tipo ArrayList<PlayList> responsável por armazenar o as playlists.
+
 
 
