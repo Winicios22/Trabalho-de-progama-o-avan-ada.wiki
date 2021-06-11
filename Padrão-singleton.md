@@ -47,6 +47,81 @@ Que e usado para adicionar musicas no dispositivo que onde fica todas as musicas
 
 Que são respopnsaveis por criar e excluir play lists. 
 
+    public void listarPL() {
+       if(arquivo.hasNext() == true){
+           int i = 0;
+           System.out.println("-----------ALL PLAYLISTS-----------");
+        while(playlists.hasNext()){
+            PlayList pl = (PlayList) playlists.next();
+            System.out.println(i + ":" + pl.getNome());
+            i++;
+        }
+        System.out.println("-----------------------------------");
+        }else{System.out.println("Nenhuma PlayList foi encontrada!");}
+   }
+
+Lista as play listes.
+   
+      public void listarAllMusica() {
+       int i = 0;
+       System.out.println("-----------ALL MUSICS-----------");
+        while(arquivo.hasNext()){
+           Musica musica = (Musica) arquivo.next();
+            System.out.println(i + ":" + musica.getNome() + " - " + musica.getArtista());
+            i++;
+        }
+        System.out.println("---------------------------------");
+   }
+
+Mostra todas as musicas do catalogo.
+   
+     public void addMusic(int index, int inde){
+       int i = 0;
+       while(playlists.hasNext()){
+           PlayList pl = (PlayList) playlists.next();
+        if(i == index){
+            pl.addMusica(inde);
+        }i++;
+   
+Adiciona musica em play lists já existentes.
+
+    public void listarMusicPL(int index){
+       int i = 0;
+       while(playlists.hasNext()){
+           PlayList pl = (PlayList) playlists.next();
+        if(i == index){
+            pl.listarMusica();
+        }i++;
+   }
+   }
+
+Lista as musicas de uma determinada play list.
+   
+    public void excluirMusicDisp(int index){
+       int i = 0;
+       while(arquivo.hasNext()){
+           Musica pl = (Musica) arquivo.next();
+        if(i == index){
+            arquivo.remove(pl);
+            System.out.println("A musica " + pl.getNome() + " - " + pl.getArtista() + " foi removida");
+        }i++;
+   }
+   }
+
+Retira musicas do dispositivo.
+
+  public void excluirMusicPL(int index, int music){
+        int i = 0;
+       while(playlists.hasNext()){
+           PlayList pl = (PlayList) playlists.next();
+        if(i == index){
+            pl.excluirMusic(music);
+        }i++;
+   }
+   }
+
+Retira uma musica de uma play list especifica.
+
 
 ## Código:
 
