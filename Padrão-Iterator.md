@@ -70,3 +70,49 @@ O iteratorPL contém um atributo de lista do tipo ArrayList<PlayList> responsáv
 
 
 
+      package  ProjectPL.IteratorUtil ; 
+
+      import  java.util.ArrayList ; 
+      import  ProjectPL.PlayList ; 
+
+
+      public  class  iteratorPL  implements  myIterator { 
+
+          privada  ArrayList < PlayList > lista ; 
+          privados  int contagem de ; 
+          private  int  qtd; 
+
+          public  iteratorPL (){ 
+      lista =  nova < PlayList > ArrayList (); 
+      contagem =  0 ; 
+              qtd  =  0 ; 
+          } 
+
+          public  void  add ( PlayList  novo ){ 
+              lista . add(novo); 
+              ++ qtd; 
+          } 
+
+          public  void  remove ( PlayList  pl ){ 
+              lista . remove(pl); 
+              -- qtd; 
+          } 
+
+          @Sobrepor 
+          public  boolean  hasNext () { 
+               if (contagem > = lista . tamanho () || lista . obter (contagem) ==  nulo ) { 
+      contagem =  0 ; 
+                  return  false ; 
+      } else { 
+                  return  true ; 
+      } 
+          } 
+
+          @Sobrepor 
+          public  Object  next () { 
+               PlayList pl = lista . get (contar); 
+              ++ contagem; 
+              return pl; 
+          } 
+
+      } 
