@@ -110,15 +110,15 @@ Lista as musicas de uma determinada play list.
 
 Retira musicas do dispositivo.
 
-  public void excluirMusicPL(int index, int music){
+    public void excluirMusicPL(int index, int music){
         int i = 0;
        while(playlists.hasNext()){
            PlayList pl = (PlayList) playlists.next();
         if(i == index){
             pl.excluirMusic(music);
         }i++;
-   }
-   }
+    }
+    }
 
 Retira uma musica de uma play list especifica.
 
