@@ -8,10 +8,9 @@ O padrão de projeto iterator utilizado no código contém uma classe Interface 
 
     public interface myIterator {
     
-     // tem proximo
-    boolean hasNext();
-    //pega proximo
-    Object next();
-    
-}
+            // tem proximo
+            boolean hasNext();
+            //pega proximo
+            Object next();
+    }
 
