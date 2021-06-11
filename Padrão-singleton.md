@@ -16,7 +16,16 @@ E pelo método getInstance():
             instance = new dispositivo();
         return instance;
     }
- 
+
+Através dessa instancia e desse método a classe garante que aja um ponto de acesso global e que só haja uma única instancia de (instance) no código. Essa classe também usa alguns métodos vindos da nossa outra classe Iterator esses métodos são usados para percorrer nossas estruturas de dados onde esta sendo armazenado nossas musicas e play listes as métodos que utilizam o iterator são:
+
+    public void addMusicaDisp(String nome, String artista) {
+       arquivo.add(new Musica(nome,artista));
+       System.out.println("Nova musica " + nome + " - " + artista + " adicionado ao dispositivo ");
+    }
+
+Que e usado para adicionar musicas no dispositivo que onde fica todas as musicas que podem ser selecionadas para compor uma play list.
+   
 
 ## Código:
 
