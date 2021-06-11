@@ -14,3 +14,55 @@ O padrão de projeto iterator utilizado no código contém uma classe Interface 
             Object next();
     }
 
+Outras duas classes chamadas IteratorMusica e IteratorPL implementam a classe myIterator onde é adicionado algoritmos específicos para percorrer a coleção. O objeto iterador deve monitorar o progresso da travessia por conta própria.
+
+O iteratorMusica contém um atributo de lista do tipo ArrayListM<Musica> responsável por armazenar o as musicas.
+
+      package  ProjectPL.IteratorUtil ; 
+
+      import  java.util.ArrayList ; 
+      import  ProjectPL.Musica ; 
+
+
+      public  class  iteratorMusica  implements  myIterator { 
+    
+         private  ArrayList< Musica >  lista; 
+         privados  int contagem de ; 
+         private  int  qtd; 
+    
+          public  iteratorMusica (){ 
+             lista =  novo < Musica > ArrayList (); 
+             contagem =  0 ; 
+             qtd  =  0 ; 
+          } 
+    
+          public  void  add ( Musica  novo ){ 
+          lista . add(novo); 
+          ++ qtd; 
+          } 
+    
+          public  void  remove ( Musica  musica ){ 
+          lista . remove(musica); 
+          -- qtd; 
+          } 
+    
+          @Sobrepor 
+          public  boolean  hasNext () { 
+               if (contagem > = lista . tamanho () || lista . obter (contagem) ==  nulo ) { 
+             contagem =  0 ; 
+             return  false ; 
+          } else { 
+             return  true ; 
+          } 
+             } 
+    
+          @Sobrepor 
+          public  Object  next () { 
+            Música música = lista . get (contar); 
+            ++ contagem; 
+            retorno música de ; 
+         } 
+    
+          } 
+
+
