@@ -1,4 +1,4 @@
-![](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/blob/main/imagens/icon.png)
+![](https://raw.githubusercontent.com/Winicios22/Trabalho-de-progama-o-avan-ada/main/playlist%20creator%20logo%20menor.png)
 ## PROJETO PLAY LIST:
 
 **DESCRIÇÃO**
