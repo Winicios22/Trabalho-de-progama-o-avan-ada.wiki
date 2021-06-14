@@ -4,6 +4,8 @@
 
 ## Sobre o código:
 
+Em nossa classe Facade temos vários métodos em especial o método play() que e responsável por chamar e controlar os métodos menu(), menuPL() e  menuMusic() esses métodos tem a função de imprimir informações sobre as funcionalidades de cada menu e proporcionar a interação do usuário com as funcionalidades de cada menu 
+
 ## Código:
 
 
