@@ -8,7 +8,7 @@ Em nossa classe Facade temos vários métodos em especial o método play() que e
 
 * método menuPL():
 
-Esse método além de imprimir um guia pro usuário poder interagir com as playlists ele ainda faz algumas tratativas por meio de chamadas de métodos como por exemplo ele chama o método listarPL() que faz a listagem de todas as play listes registradas no sistema 
+Esse método além de imprimir um guia pro usuário poder interagir com as playlists ele ainda faz algumas tratativas por meio de chamadas de métodos como por exemplo ele chama o método listarPL() que faz a listagem de todas as play listes registradas no sistema também temos os métodos referentes a função de selecionar plailysts que são os métodos listarMusicPL() e  musicasPL()
 
 ## Código:
 
