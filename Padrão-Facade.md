@@ -8,11 +8,17 @@ Em nossa classe Facade temos vários métodos em especial o método play() que e
 
 * método menuPL():
 
-Guia para usuário interagir com as funcionalidades do menu playlists.
+Guia para usuário interagir com as funcionalidades do menu de playlists.
 
-![](https://raw.githubusercontent.com/Winicios22/Trabalho-de-progama-o-avan-ada/main/menu%20pl.png)
+![](https://raw.githubusercontent.com/Winicios22/Trabalho-de-progama-o-avan-ada/main/ProjectPL%20-%20Apache%20NetBeans%20IDE%2012.0%2014_06_2021%2012_24_55.png)
 
 Esse método além de imprimir um guia pro usuário poder interagir com as playlists ele ainda faz algumas tratativas por meio de chamadas de métodos como por exemplo ele chama o método listarPL() que faz a listagem de todas as play listes registradas no sistema também temos os métodos referentes a função de selecionar plailysts que são os métodos listarMusicPL() e  musicasPL() pra as funções de criar e excluir uma playlists usamos os métodos criarPL() e excluirPL().
+
+Guia para usuário interagir com as funcionalidades do menu de musicas.
+* menuMusic():
+
+![](https://raw.githubusercontent.com/Winicios22/Trabalho-de-progama-o-avan-ada/main/ProjectPL%20-%20Apache%20NetBeans%20IDE%2012.0%2014_06_2021%2012_41_15.png)
+
 
 ## Código:
 
