@@ -16,6 +16,6 @@ Usaremos alguns padrões de projetos nessa aplicação, esses padrões são Sing
 
 * [Padrão Singleton](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-singleton)
 
-* [Padrão Facade](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-decorator)
+* [Padrão Facade](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-Facade)
 
 * [padrão Iterator](https://github.com/Winicios22/Trabalho-de-progama-o-avan-ada/wiki/Padrão-Iterator)
