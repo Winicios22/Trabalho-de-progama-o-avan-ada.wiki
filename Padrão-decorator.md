@@ -88,6 +88,50 @@ Sua função e imprimir informações para guiar o usuário para escolher os men
             System.out.println("==============================================");
         } 
 
+* menuMusic():
+S
+
+        private void menuMusic(){
+         
+         dispositivo c = dispositivo.getInstance();
+         Scanner scanner = new Scanner(System.in);
+        
+         boolean f = false;
+        while(!f){
+                    listarAllMusica();
+                    
+                    System.out.println("==============Menu de Musicas==============");
+                    System.out.println("      Escolha a opçoes: ");
+                    System.out.println("(1)   Adicionar Musica");
+                    System.out.println("(2)   Excluir Musica");
+                    System.out.println("(3)   Voltar");
+                    System.out.println("===========================================");
+                    
+                     Scanner escolher2 = new Scanner(System.in);
+                    
+                    int j = escolher2.nextInt();
+                    if(j==1){
+                        Scanner scanner3 = new Scanner(System.in);
+                        System.out.println("Digite o nome da musica:");
+                        String musica = scanner3.nextLine();
+                        System.out.println("Digite o nome da banda:");
+                        String banda = scanner3.nextLine();
+                        
+                        addMusicaDisp(musica, banda);
+                        
+                    }
+                    if(j==2){
+                        Scanner scan = new Scanner(System.in);
+                         System.out.println("Digite o id da musica que deseja excluir");
+                        int id = scan.nextInt();
+                         excluirMusicDisp(id);
+                         
+                    }
+                    if(j==3){f=true;}
+                    
+        }
+    }
+
 
 ## Código:
 
