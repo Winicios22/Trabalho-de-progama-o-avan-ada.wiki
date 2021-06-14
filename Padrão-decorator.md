@@ -4,6 +4,91 @@
 
 ## Sobre o código:
 
+Entre os métodos que estão na classe Facade temos:
+
+O método play() e usado para abrir os menus por onde o usuário pode interagir com os outros métodos. 
+
+    public void play(){
+        
+        Scanner scanner = new Scanner(System.in);
+        boolean fechar = false;
+        while(!fechar){
+            menu();
+            int escolher = scanner.nextInt();
+            switch(escolher){
+                case 1:
+                    menuPL();
+                 break;
+                case 2:
+                   menuMusic();
+                 break;
+                case 3:
+                    fechar=true;
+                 break;
+            }
+        }
+    }
+
+Dentro do método play() a outros métodos esses métodos chamam outros menus que chamam os métodos que vão interagir com as listas de musicas ou plylists entre os métodos de menu temos:
+
+* menuPL( ):
+
+Esse método controla as playlists.
+
+    private void menuPL(){
+                    
+         dispositivo c = dispositivo.getInstance();
+         Scanner scanner = new Scanner(System.in);
+        boolean f = false;
+        while(!f){
+                    listarPL();
+                    
+                    System.out.println("=============Menu de PlayLists=============");
+                    System.out.println("      Escolha a opçoes: ");
+                    System.out.println("(1)   Selecionar PlayList");
+                    System.out.println("(2)   Criar PlayList");
+                    System.out.println("(3)   Excluir PlayList");
+                    System.out.println("(4)   Voltar");
+                    System.out.println("===========================================");
+                    
+                    int i = scanner.nextInt();
+                    
+                    Scanner scanner2 = new Scanner(System.in);
+                    
+                    if(i==1){
+                        System.out.println("Digite o id da Playlist que deseja selecionar");
+                        int id = scanner.nextInt();
+                        listarMusicPL(id);
+                        musicasPL(id);
+                    }
+                    if(i==2){
+                        System.out.println("Digite o nome da sua Playlist:");
+                         String nome = scanner2.nextLine();
+                        criarPL(nome);
+                    }
+                    if(i==3){
+                        System.out.println("Digite o id da playlist que deseja excluir");
+                        int id = scanner2.nextInt();
+                        excluirPL(id);
+                    }
+                    if(i==4){f=true;}
+        }
+        }
+
+* menu():
+
+Sua função e imprimir informações para guiar o usuário para escolher os menus.
+
+       private void menu(){
+            System.out.println("================Menu principal================");
+            System.out.println("      Digite a opçoes: ");
+            System.out.println("(1)   PlayLists ");
+            System.out.println("(2)   All Musics ");
+            System.out.println("(3)   Fechar o programa ");
+            System.out.println("==============================================");
+        } 
+
+
 ## Código:
 
 
