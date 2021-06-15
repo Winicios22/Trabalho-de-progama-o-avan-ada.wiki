@@ -12,7 +12,11 @@ Guia para usuário interagir com as funcionalidades do menu de playlists.
 
 ![](https://raw.githubusercontent.com/Winicios22/Trabalho-de-progama-o-avan-ada/main/ProjectPL%20-%20Apache%20NetBeans%20IDE%2012.0%2014_06_2021%2012_24_55.png)
 
-Esse método além de imprimir um guia pro usuário poder interagir com as playlists ele ainda faz algumas tratativas por meio de chamadas de métodos como por exemplo ele chama o método listarPL() que faz a listagem de todas as play listes registradas no sistema também temos os métodos referentes a função de selecionar plailysts que são os métodos listarMusicPL() e  musicasPL() pra as funções de criar e excluir uma playlists usamos os métodos criarPL() e excluirPL().
+Esse método além de imprimir um guia pro usuário poder interagir com as playlists ele ainda faz algumas tratativas por meio de chamadas de métodos como por exemplo ele chama o método listarPL() que faz a listagem de todas as play lists registradas no sistema também temos os métodos referentes a função de selecionar playllists que ao ser selecionada chama o método musicasPL(id) que redireciona o usuário para um novo menu onde ele poderar adicionar uma musica na playlist que ele queira ou remover uma musica da playlist essas ações são realizadas por meio dos métodos addMusic(id, musica) e excluirMusicPL(id,music).
+
+Já as funções Criar PlayList e Excluir PlayList usam os métodos criarPL() e excluirPL().
+
+
 
 * Método menuMusic():
 
