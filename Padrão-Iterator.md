@@ -1,5 +1,5 @@
-##Diagrama de Classe:
-
+## Diagrama de Classe:
+![](https://raw.githubusercontent.com/Winicios22/Trabalho-de-progama-o-avan-ada/main/Sem%20t%C3%ADtulo.png)
 
 ## Sobre o código
 O Iterator é um padrão de projeto comportamental que permite a você percorrer elementos de uma coleção sem expor as representações dele (lista, pilha, árvore, etc.)
